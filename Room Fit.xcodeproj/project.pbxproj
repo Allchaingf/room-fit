@@ -7,18 +7,52 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		3A5702AB2FC46DC700823163 /* Room_FitApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A5702AA2FC46DC700823163 /* Room_FitApp.swift */; };
-		3A5702AD2FC46DC700823163 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A5702AC2FC46DC700823163 /* ContentView.swift */; };
 		3A5702AF2FC46DCA00823163 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3A5702AE2FC46DCA00823163 /* Assets.xcassets */; };
 		3A5702B22FC46DCA00823163 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3A5702B12FC46DCA00823163 /* Preview Assets.xcassets */; };
+		3A5702DE2FC46EC200823163 /* BUILD_INSTRUCTIONS.md in Resources */ = {isa = PBXBuildFile; fileRef = 3A5702BB2FC46EC200823163 /* BUILD_INSTRUCTIONS.md */; };
+		3A5702DF2FC46EC200823163 /* Stores.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A5702BE2FC46EC200823163 /* Stores.swift */; };
+		3A5702E02FC46EC200823163 /* AppState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A5702C22FC46EC200823163 /* AppState.swift */; };
+		3A5702E12FC46EC200823163 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A5702C32FC46EC200823163 /* RootView.swift */; };
+		3A5702E22FC46EC200823163 /* RoomFitApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A5702C42FC46EC200823163 /* RoomFitApp.swift */; };
+		3A5702E32FC46EC200823163 /* DesignSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A5702C62FC46EC200823163 /* DesignSystem.swift */; };
+		3A5702E42FC46EC200823163 /* FitCheckAnalyzer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A5702C72FC46EC200823163 /* FitCheckAnalyzer.swift */; };
+		3A5702E52FC46EC200823163 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A5702C92FC46EC200823163 /* Models.swift */; };
+		3A5702E62FC46EC200823163 /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A5702CB2FC46EC200823163 /* Components.swift */; };
+		3A5702E72FC46EC200823163 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A5702CD2FC46EC200823163 /* MainTabView.swift */; };
+		3A5702E82FC46EC200823163 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A5702CF2FC46EC200823163 /* SettingsView.swift */; };
+		3A5702E92FC46EC200823163 /* SplashView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A5702D12FC46EC200823163 /* SplashView.swift */; };
+		3A5702EC2FC46EC200823163 /* FitCheckView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A5702D72FC46EC200823163 /* FitCheckView.swift */; };
+		3A5702ED2FC46EC200823163 /* DashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A5702D92FC46EC200823163 /* DashboardView.swift */; };
+		3A5702EE2FC46EC200823163 /* RoomsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A5702DB2FC46EC200823163 /* RoomsView.swift */; };
+		3A5702F12FC4709B00823163 /* OnboardingViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A5702F02FC4709B00823163 /* OnboardingViews.swift */; };
+		3A5702F32FC470AC00823163 /* ProjectsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A5702F22FC470AC00823163 /* ProjectsView.swift */; };
+		3A5702F52FC470BB00823163 /* TasksAndMoreViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A5702F42FC470BB00823163 /* TasksAndMoreViews.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		3A5702A72FC46DC700823163 /* Room Fit.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Room Fit.app"; sourceTree = BUILT_PRODUCTS_DIR; };
-		3A5702AA2FC46DC700823163 /* Room_FitApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Room_FitApp.swift; sourceTree = "<group>"; };
-		3A5702AC2FC46DC700823163 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		3A5702AE2FC46DCA00823163 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		3A5702B12FC46DCA00823163 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		3A5702B82FC46DF100823163 /* Room Fit.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "Room Fit.entitlements"; sourceTree = "<group>"; };
+		3A5702B92FC46DF800823163 /* Room-Fit-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "Room-Fit-Info.plist"; sourceTree = SOURCE_ROOT; };
+		3A5702BB2FC46EC200823163 /* BUILD_INSTRUCTIONS.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = net.daringfireball.markdown; path = BUILD_INSTRUCTIONS.md; sourceTree = "<group>"; };
+		3A5702BE2FC46EC200823163 /* Stores.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Stores.swift; sourceTree = "<group>"; };
+		3A5702C22FC46EC200823163 /* AppState.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AppState.swift; sourceTree = "<group>"; };
+		3A5702C32FC46EC200823163 /* RootView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		3A5702C42FC46EC200823163 /* RoomFitApp.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RoomFitApp.swift; sourceTree = "<group>"; };
+		3A5702C62FC46EC200823163 /* DesignSystem.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = DesignSystem.swift; sourceTree = "<group>"; };
+		3A5702C72FC46EC200823163 /* FitCheckAnalyzer.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = FitCheckAnalyzer.swift; sourceTree = "<group>"; };
+		3A5702C92FC46EC200823163 /* Models.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		3A5702CB2FC46EC200823163 /* Components.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+		3A5702CD2FC46EC200823163 /* MainTabView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		3A5702CF2FC46EC200823163 /* SettingsView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		3A5702D12FC46EC200823163 /* SplashView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SplashView.swift; sourceTree = "<group>"; };
+		3A5702D72FC46EC200823163 /* FitCheckView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = FitCheckView.swift; sourceTree = "<group>"; };
+		3A5702D92FC46EC200823163 /* DashboardView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = DashboardView.swift; sourceTree = "<group>"; };
+		3A5702DB2FC46EC200823163 /* RoomsView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = RoomsView.swift; sourceTree = "<group>"; };
+		3A5702F02FC4709B00823163 /* OnboardingViews.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = OnboardingViews.swift; path = "../../../../../../../Downloads/RoomFit 2/RoomFit/Views/Onboarding/OnboardingViews.swift"; sourceTree = "<group>"; };
+		3A5702F22FC470AC00823163 /* ProjectsView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = ProjectsView.swift; path = "../../../../../../../Downloads/RoomFit 2/RoomFit/Views/Projects/ProjectsView.swift"; sourceTree = "<group>"; };
+		3A5702F42FC470BB00823163 /* TasksAndMoreViews.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = TasksAndMoreViews.swift; path = "../../../../../../../Downloads/RoomFit 2/RoomFit/Views/Tasks/TasksAndMoreViews.swift"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -51,8 +85,9 @@
 		3A5702A92FC46DC700823163 /* Room Fit */ = {
 			isa = PBXGroup;
 			children = (
-				3A5702AA2FC46DC700823163 /* Room_FitApp.swift */,
-				3A5702AC2FC46DC700823163 /* ContentView.swift */,
+				3A5702B92FC46DF800823163 /* Room-Fit-Info.plist */,
+				3A5702B82FC46DF100823163 /* Room Fit.entitlements */,
+				3A5702BA2FC46EC200823163 /* RoomFit */,
 				3A5702AE2FC46DCA00823163 /* Assets.xcassets */,
 				3A5702B02FC46DCA00823163 /* Preview Content */,
 			);
@@ -65,6 +100,167 @@
 				3A5702B12FC46DCA00823163 /* Preview Assets.xcassets */,
 			);
 			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		3A5702BA2FC46EC200823163 /* RoomFit */ = {
+			isa = PBXGroup;
+			children = (
+				3A5702BB2FC46EC200823163 /* BUILD_INSTRUCTIONS.md */,
+				3A5702BC2FC46EC200823163 /* RoomFit */,
+			);
+			path = RoomFit;
+			sourceTree = "<group>";
+		};
+		3A5702BC2FC46EC200823163 /* RoomFit */ = {
+			isa = PBXGroup;
+			children = (
+				3A5702BD2FC46EC200823163 /* ViewModels */,
+				3A5702BF2FC46EC200823163 /* {App,Models,ViewModels,Views */,
+				3A5702C12FC46EC200823163 /* App */,
+				3A5702C52FC46EC200823163 /* Utils */,
+				3A5702C82FC46EC200823163 /* Models */,
+				3A5702CA2FC46EC200823163 /* Components */,
+				3A5702CC2FC46EC200823163 /* Views */,
+			);
+			path = RoomFit;
+			sourceTree = "<group>";
+		};
+		3A5702BD2FC46EC200823163 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				3A5702BE2FC46EC200823163 /* Stores.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		3A5702BF2FC46EC200823163 /* {App,Models,ViewModels,Views */ = {
+			isa = PBXGroup;
+			children = (
+				3A5702C02FC46EC200823163 /* {Splash,Onboarding,Dashboard,Projects,Rooms,FitCheck,Records,Tasks,Calendar,Photos,Reports,Settings,Notifications},Utils,Components} */,
+			);
+			path = "{App,Models,ViewModels,Views";
+			sourceTree = "<group>";
+		};
+		3A5702C02FC46EC200823163 /* {Splash,Onboarding,Dashboard,Projects,Rooms,FitCheck,Records,Tasks,Calendar,Photos,Reports,Settings,Notifications},Utils,Components} */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = "{Splash,Onboarding,Dashboard,Projects,Rooms,FitCheck,Records,Tasks,Calendar,Photos,Reports,Settings,Notifications},Utils,Components}";
+			sourceTree = "<group>";
+		};
+		3A5702C12FC46EC200823163 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				3A5702C22FC46EC200823163 /* AppState.swift */,
+				3A5702C32FC46EC200823163 /* RootView.swift */,
+				3A5702C42FC46EC200823163 /* RoomFitApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		3A5702C52FC46EC200823163 /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+				3A5702C62FC46EC200823163 /* DesignSystem.swift */,
+				3A5702C72FC46EC200823163 /* FitCheckAnalyzer.swift */,
+			);
+			path = Utils;
+			sourceTree = "<group>";
+		};
+		3A5702C82FC46EC200823163 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				3A5702C92FC46EC200823163 /* Models.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		3A5702CA2FC46EC200823163 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				3A5702CB2FC46EC200823163 /* Components.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		3A5702CC2FC46EC200823163 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				3A5702CD2FC46EC200823163 /* MainTabView.swift */,
+				3A5702CE2FC46EC200823163 /* Settings */,
+				3A5702D02FC46EC200823163 /* Splash */,
+				3A5702D22FC46EC200823163 /* Tasks */,
+				3A5702D42FC46EC200823163 /* Projects */,
+				3A5702D62FC46EC200823163 /* FitCheck */,
+				3A5702D82FC46EC200823163 /* Dashboard */,
+				3A5702DA2FC46EC200823163 /* Rooms */,
+				3A5702DC2FC46EC200823163 /* Onboarding */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		3A5702CE2FC46EC200823163 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				3A5702CF2FC46EC200823163 /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		3A5702D02FC46EC200823163 /* Splash */ = {
+			isa = PBXGroup;
+			children = (
+				3A5702D12FC46EC200823163 /* SplashView.swift */,
+			);
+			path = Splash;
+			sourceTree = "<group>";
+		};
+		3A5702D22FC46EC200823163 /* Tasks */ = {
+			isa = PBXGroup;
+			children = (
+				3A5702F42FC470BB00823163 /* TasksAndMoreViews.swift */,
+			);
+			path = Tasks;
+			sourceTree = "<group>";
+		};
+		3A5702D42FC46EC200823163 /* Projects */ = {
+			isa = PBXGroup;
+			children = (
+				3A5702F22FC470AC00823163 /* ProjectsView.swift */,
+			);
+			path = Projects;
+			sourceTree = "<group>";
+		};
+		3A5702D62FC46EC200823163 /* FitCheck */ = {
+			isa = PBXGroup;
+			children = (
+				3A5702D72FC46EC200823163 /* FitCheckView.swift */,
+			);
+			path = FitCheck;
+			sourceTree = "<group>";
+		};
+		3A5702D82FC46EC200823163 /* Dashboard */ = {
+			isa = PBXGroup;
+			children = (
+				3A5702D92FC46EC200823163 /* DashboardView.swift */,
+			);
+			path = Dashboard;
+			sourceTree = "<group>";
+		};
+		3A5702DA2FC46EC200823163 /* Rooms */ = {
+			isa = PBXGroup;
+			children = (
+				3A5702DB2FC46EC200823163 /* RoomsView.swift */,
+			);
+			path = Rooms;
+			sourceTree = "<group>";
+		};
+		3A5702DC2FC46EC200823163 /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				3A5702F02FC4709B00823163 /* OnboardingViews.swift */,
+			);
+			path = Onboarding;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -125,6 +321,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				3A5702DE2FC46EC200823163 /* BUILD_INSTRUCTIONS.md in Resources */,
 				3A5702B22FC46DCA00823163 /* Preview Assets.xcassets in Resources */,
 				3A5702AF2FC46DCA00823163 /* Assets.xcassets in Resources */,
 			);
@@ -137,8 +334,23 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				3A5702AD2FC46DC700823163 /* ContentView.swift in Sources */,
-				3A5702AB2FC46DC700823163 /* Room_FitApp.swift in Sources */,
+				3A5702E42FC46EC200823163 /* FitCheckAnalyzer.swift in Sources */,
+				3A5702F12FC4709B00823163 /* OnboardingViews.swift in Sources */,
+				3A5702F52FC470BB00823163 /* TasksAndMoreViews.swift in Sources */,
+				3A5702F32FC470AC00823163 /* ProjectsView.swift in Sources */,
+				3A5702E92FC46EC200823163 /* SplashView.swift in Sources */,
+				3A5702E62FC46EC200823163 /* Components.swift in Sources */,
+				3A5702EC2FC46EC200823163 /* FitCheckView.swift in Sources */,
+				3A5702E72FC46EC200823163 /* MainTabView.swift in Sources */,
+				3A5702EE2FC46EC200823163 /* RoomsView.swift in Sources */,
+				3A5702ED2FC46EC200823163 /* DashboardView.swift in Sources */,
+				3A5702E22FC46EC200823163 /* RoomFitApp.swift in Sources */,
+				3A5702E32FC46EC200823163 /* DesignSystem.swift in Sources */,
+				3A5702E82FC46EC200823163 /* SettingsView.swift in Sources */,
+				3A5702DF2FC46EC200823163 /* Stores.swift in Sources */,
+				3A5702E02FC46EC200823163 /* AppState.swift in Sources */,
+				3A5702E12FC46EC200823163 /* RootView.swift in Sources */,
+				3A5702E52FC46EC200823163 /* Models.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -264,11 +476,14 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Room Fit/Room Fit.entitlements";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"Room Fit/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Room-Fit-Info.plist";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Allow to use your camera in this application";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -292,11 +507,14 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "Room Fit/Room Fit.entitlements";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"Room Fit/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Room-Fit-Info.plist";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Allow to use your camera in this application";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
